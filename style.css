@@ -166,6 +166,8 @@ section h2{ font-size: 1.5rem; margin-bottom: 20px; }
 .entry:last-child{ border-bottom: 1px solid var(--line); }
 .entry .tag{ font-size: 13px; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; }
 .entry h3{ font-size: 1.2rem; margin: 8px 0 2px; }
+.entry .role{ display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin: 18px 0 6px; }
+.entry .role h4{ font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1.05rem; margin: 0; }
 .entry .org{ color: var(--text-dim); font-size: 0.98rem; margin-bottom: 12px; }
 .entry p{ color: var(--text-dim); font-size: 1.02rem; max-width: 58ch; }
 .entry ul{ margin: 4px 0 0; padding-left: 20px; max-width: 58ch; }
